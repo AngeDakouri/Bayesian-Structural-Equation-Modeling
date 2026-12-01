@@ -1,6 +1,4 @@
-# Bayesian-Structural-Equation-Modeling
-
-# Longitudinal Analysis of BMI and Binge-Eating Behaviours in ALSPAC
+# Bayesian Longitudinal Analysis of BMI and Binge-Eating Behaviours in ALSPAC
 
 ## 1. Project Overview
 
